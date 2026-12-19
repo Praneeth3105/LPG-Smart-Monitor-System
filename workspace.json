@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T01:49:09.609Z",
+  "generatedAtEpochMs": 1797644949609,
+  "generator": {
+    "name": "Code Janitor",
+    "feature": "workspace-memory"
+  },
+  "handoffGuidance": [
+    "Read graphify-out/GRAPH_REPORT.md first for architecture and dependency questions.",
+    "Use workspace.json for machine-readable repo context before scanning broad parts of the repository.",
+    "Use graphify-out/WORKSPACE_MEMORY.md and workspacememory.md for human-readable handoff notes, recent changes, and Git-aware status."
+  ],
+  "workspace": {
+    "name": "LPG Smart Monitor System",
+    "root": "d:\\Engineering Projects\\LPG Smart Monitor System\\LPG Smart Monitor System",
+    "activeFile": "config.json",
+    "refreshReason": "tracked-change",
+    "outputFiles": {
+      "markdown": "graphify-out/WORKSPACE_MEMORY.md",
+      "markdownMirror": "workspacememory.md",
+      "structuredManifest": "workspace.json"
+    },
+    "suggestedStartingPoints": [
+      "config.json",
+      "config.example.json",
+      ".gitignore",
+      "README.md"
+    ],
+    "stats": {
+      "totalFiles": 14,
+      "topLevelAreas": [
+        {
+          "name": "[root]",
+          "count": 9
+        },
+        {
+          "name": "static",
+          "count": 3
+        },
+        {
+          "name": "data",
+          "count": 1
+        },
+        {
+          "name": "Smart LPG Monitor",
+          "count": 1
+        }
+      ],
+      "primaryFileTypes": [
+        {
+          "name": ".json",
+          "count": 3
+        },
+        {
+          "name": ".md",
+          "count": 2
+        },
+        {
+          "name": ".bat",
+          "count": 1
+        },
+        {
+          "name": ".css",
+          "count": 1
+        },
+        {
+          "name": ".csv",
+          "count": 1
+        },
+        {
+          "name": ".html",
+          "count": 1
+        },
+        {
+          "name": ".ino",
+          "count": 1
+        },
+        {
+          "name": ".js",
+          "count": 1
+        }
+      ],
+      "keyFiles": [
+        ".gitignore",
+        "README.md"
+      ],
+      "fileInventory": [
+        {
+          "path": ".gitignore",
+          "topLevelArea": "[root]",
+          "extension": "[no extension]",
+          "isKeyFile": true
+        },
+        {
+          "path": "app.py",
+          "topLevelArea": "[root]",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": "config.json",
+          "topLevelArea": "[root]",
+          "extension": ".json",
+          "isKeyFile": false
+        },
+        {
+          "path": "data/monitor.sqlite3",
+          "topLevelArea": "data",
+          "extension": ".sqlite3",
+          "isKeyFile": false
+        },
+        {
+          "path": "demo_dataset.csv",
+          "topLevelArea": "[root]",
+          "extension": ".csv",
+          "isKeyFile": false
+        },
+        {
+          "path": "firebase_rules.json",
+          "topLevelArea": "[root]",
+          "extension": ".json",
+          "isKeyFile": false
+        },
+        {
+          "path": "README.md",
+          "topLevelArea": "[root]",
+          "extension": ".md",
+          "isKeyFile": true
+        },
+        {
+          "path": "Smart LPG Monitor/Smart LPG Monitor.ino",
+          "topLevelArea": "Smart LPG Monitor",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "start.bat",
+          "topLevelArea": "[root]",
+          "extension": ".bat",
+          "isKeyFile": false
+        },
+        {
+          "path": "static/app.js",
+          "topLevelArea": "static",
+          "extension": ".js",
+          "isKeyFile": false
+        },
+        {
+          "path": "static/index.html",
+          "topLevelArea": "static",
+          "extension": ".html",
+          "isKeyFile": false
+        },
+        {
+          "path": "static/style.css",
+          "topLevelArea": "static",
+          "extension": ".css",
+          "isKeyFile": false
+        },
+        {
+          "path": "workspace.json",
+          "topLevelArea": "[root]",
+          "extension": ".json",
+          "isKeyFile": false
+        },
+        {
+          "path": "workspacememory.md",
+          "topLevelArea": "[root]",
+          "extension": ".md",
+          "isKeyFile": false
+        }
+      ]
+    }
+  },
+  "package": {
+    "available": false,
+    "error": "package.json was not found."
+  },
+  "currentStack": {
+    "lastActivityAt": "2026-12-19T01:49:07.763Z",
+    "trackedChangeCount": 9,
+    "trackedFileSnapshotCount": 1,
+    "changeTypeCounts": {
+      "save": 8,
+      "create": 0,
+      "delete": 1,
+      "rename": 0
+    }
+  },
+  "trackedSnapshots": [
+    {
+      "filePath": "config.json",
+      "updatedAt": 1797644947763,
+      "lineCount": 12,
+      "charCount": 329,
+      "hash": "d83264a8b8a9",
+      "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"\", / \"firebase_password\": \"\", / \"device_id\": \"l..."
+    }
+  ],
+  "recentChanges": [
+    {
+      "type": "save",
+      "path": "config.json",
+      "toPath": "",
+      "summary": "Line 8: removed 1 line.",
+      "recordedAt": "2026-12-19T01:49:07.763Z",
+      "recordedAtEpochMs": 1797644947763,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 339,
+        "hash": "ce2e82ae5614",
+        "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"\", / \"firebase_password\": \"\", / \"device_id\": \"l...",
+        "updatedAt": 1797644947763
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 329,
+        "hash": "d83264a8b8a9",
+        "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"\", / \"firebase_password\": \"\", / \"device_id\": \"l...",
+        "updatedAt": 1797644947763
+      },
+      "diff": {
+        "lineStart": 8,
+        "removedLines": 1,
+        "addedLines": 0,
+        "summary": "Line 8: removed 1 line.",
+        "beforeFragment": "5894540112",
+        "afterFragment": ""
+      }
+    },
+    {
+      "type": "save",
+      "path": "config.json",
+      "toPath": "",
+      "summary": "Saved without a textual diff.",
+      "recordedAt": "2026-12-19T01:49:05.287Z",
+      "recordedAtEpochMs": 1797644945287,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 339,
+        "hash": "ce2e82ae5614",
+        "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"\", / \"firebase_password\": \"\", / \"device_id\": \"l...",
+        "updatedAt": 1797644945287
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 339,
+        "hash": "ce2e82ae5614",
+        "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"\", / \"firebase_password\": \"\", / \"device_id\": \"l...",
+        "updatedAt": 1797644945287
+      },
+      "diff": null
+    },
+    {
+      "type": "save",
+      "path": "config.json",
+      "toPath": "",
+      "summary": "Line 5: removed 1 line.",
+      "recordedAt": "2026-12-19T01:49:00.260Z",
+      "recordedAtEpochMs": 1797644940260,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 394,
+        "hash": "2c4b6b5ecde5",
+        "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"\", / \"firebase_password\": \"AKTM@2231\", / \"devic...",
+        "updatedAt": 1797644940260
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 385,
+        "hash": "24f7bb4d4c6d",
+        "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"\", / \"firebase_password\": \"\", / \"device_id\": \"l...",
+        "updatedAt": 1797644940260
+      },
+      "diff": {
+        "lineStart": 5,
+        "removedLines": 1,
+        "addedLines": 0,
+        "summary": "Line 5: removed 1 line.",
+        "beforeFragment": "AKTM@2231",
+        "afterFragment": ""
+      }
+    },
+    {
+      "type": "save",
+      "path": "config.json",
+      "toPath": "",
+      "summary": "Saved without a textual diff.",
+      "recordedAt": "2026-12-19T01:48:56.872Z",
+      "recordedAtEpochMs": 1797644936872,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 394,
+        "hash": "2c4b6b5ecde5",
+        "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"\", / \"firebase_password\": \"AKTM@2231\", / \"devic...",
+        "updatedAt": 1797644936872
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 394,
+        "hash": "2c4b6b5ecde5",
+        "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"\", / \"firebase_password\": \"AKTM@2231\", / \"devic...",
+        "updatedAt": 1797644936872
+      },
+      "diff": null
+    },
+    {
+      "type": "delete",
+      "path": "config.example.json",
+      "toPath": "",
+      "summary": "Deleted file.",
+      "recordedAt": "2026-12-19T01:44:02.812Z",
+      "recordedAtEpochMs": 1797644642812,
+      "before": null,
+      "after": null,
+      "diff": null
+    },
+    {
+      "type": "save",
+      "path": "config.json",
+      "toPath": "",
+      "summary": "Line 9: inserted 4 lines.",
+      "recordedAt": "2026-12-19T01:43:26.073Z",
+      "recordedAtEpochMs": 1797644606073,
+      "before": {
+        "kind": "text",
+        "lineCount": 9,
+        "charCount": 363,
+        "hash": "8c43af7d1358",
+        "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"addagarlatanuja@gmail.com\", / \"firebase_passwor...",
+        "updatedAt": 1797644606073
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 409,
+        "hash": "eca2bd60dc1f",
+        "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"addagarlatanuja@gmail.com\", / \"firebase_passwor...",
+        "updatedAt": 1797644606073
+      },
+      "diff": {
+        "lineStart": 9,
+        "removedLines": 0,
+        "addedLines": 4,
+        "summary": "Line 9: inserted 4 lines.",
+        "beforeFragment": "",
+        "afterFragment": "pty_cylinder_kg\": 2.0, / \"full_gas_kg\": 5.0 / }"
+      }
+    },
+    {
+      "type": "save",
+      "path": "config.json",
+      "toPath": "",
+      "summary": "Line 5: inserted 1 line.",
+      "recordedAt": "2026-12-19T01:43:18.291Z",
+      "recordedAtEpochMs": 1797644598291,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 354,
+        "hash": "b7f24fcaa6c7",
+        "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"addagarlatanuja@gmail.com\", / \"firebase_passwor...",
+        "updatedAt": 1797644598291
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 363,
+        "hash": "c3a69cee9229",
+        "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"addagarlatanuja@gmail.com\", / \"firebase_passwor...",
+        "updatedAt": 1797644598291
+      },
+      "diff": {
+        "lineStart": 5,
+        "removedLines": 0,
+        "addedLines": 1,
+        "summary": "Line 5: inserted 1 line.",
+        "beforeFragment": "",
+        "afterFragment": "AKTM@2231"
+      }
+    },
+    {
+      "type": "save",
+      "path": "config.json",
+      "toPath": "",
+      "summary": "Line 4: inserted 1 line.",
+      "recordedAt": "2026-12-19T01:43:14.571Z",
+      "recordedAtEpochMs": 1797644594571,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 329,
+        "hash": "d83264a8b8a9",
+        "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"\", / \"firebase_password\": \"\", / \"device_id\": \"l...",
+        "updatedAt": 1797644594570
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 354,
+        "hash": "b7f24fcaa6c7",
+        "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"addagarlatanuja@gmail.com\", / \"firebase_passwor...",
+        "updatedAt": 1797644594571
+      },
+      "diff": {
+        "lineStart": 4,
+        "removedLines": 0,
+        "addedLines": 1,
+        "summary": "Line 4: inserted 1 line.",
+        "beforeFragment": "",
+        "afterFragment": "addagarlatanuja@gmail.com"
+      }
+    },
+    {
+      "type": "save",
+      "path": "config.json",
+      "toPath": "",
+      "summary": "Saved without a textual diff.",
+      "recordedAt": "2026-12-19T01:43:06.577Z",
+      "recordedAtEpochMs": 1797644586577,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 329,
+        "hash": "d83264a8b8a9",
+        "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"\", / \"firebase_password\": \"\", / \"device_id\": \"l...",
+        "updatedAt": 1797644586577
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 329,
+        "hash": "d83264a8b8a9",
+        "preview": "{ / \"firebase_api_key\": \"AIzaSyBtRf0PsHUg6dRx3QnPNiBSiaqf9n9cfzw\", / \"firebase_database_url\": \"https://load-cell-e9b33-default-rtdb.firebaseio.com\", / \"firebase_email\": \"\", / \"firebase_password\": \"\", / \"device_id\": \"l...",
+        "updatedAt": 1797644586577
+      },
+      "diff": null
+    }
+  ],
+  "hotFiles": [
+    {
+      "filePath": "config.json",
+      "count": 8
+    },
+    {
+      "filePath": "config.example.json",
+      "count": 1
+    }
+  ],
+  "git": {
+    "available": false,
+    "branch": "",
+    "headSummary": "",
+    "statusSummary": "",
+    "changedFileCount": 0,
+    "statusLines": [],
+    "error": "fatal: not a git repository (or any of the parent directories): .git"
+  },
+  "github": {
+    "available": false,
+    "summary": "Could not determine the GitHub repository from origin remote: fatal: not a git repository (or any of the parent directories): .git"
+  },
+  "graphify": {
+    "reportAvailable": false,
+    "graphAvailable": false,
+    "reportPath": "",
+    "graphPath": "",
+    "highlights": ""
+  },
+  "projectPlanner": null,
+  "agentNotes": [
+    "For recent repo changes, check recentChanges, trackedSnapshots, hotFiles, and git.",
+    "For architecture questions, combine graphify highlights with the Graphify report.",
+    "For machine-readable repo context, prefer this workspace.json manifest before broad repo scans."
+  ]
+}

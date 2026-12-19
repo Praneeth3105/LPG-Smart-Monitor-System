@@ -1,0 +1,16 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "devices": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid",
+        "$device": {
+          "history": { ".indexOn": ["uploaded_at"] },
+          "events": { ".indexOn": ["uploaded_at"] }
+        }
+      }
+    }
+  }
+}

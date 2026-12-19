@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart LPG Monitor</title>
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="top-inner">
+    <div class="brand">
+      <div class="brand-icon" aria-hidden="true"><div class="mini-tank"></div></div>
+      <div><div class="brand-name">Smart LPG Monitor</div><div class="brand-sub">Cylinder weight & refill management</div></div>
+    </div>
+    <div class="mode-switch" aria-label="Select data source">
+      <button id="mode-demo" type="button" class="mode active" aria-pressed="true">Demo mode</button>
+      <button id="mode-live" type="button" class="mode" aria-pressed="false">Live sensors</button>
+    </div>
+  </div>
+</header>
+<main class="container">
+  <div class="intro">
+    <div>
+      <p class="eyebrow">MONITORING DASHBOARD</p>
+      <h1>Cylinder overview</h1>
+      <p id="source-note" class="muted">Simulated readings for a project demonstration.</p>
+    </div>
+    <div class="quick-actions">
+      <span class="pill info" id="source-badge"><span class="dot"></span> Demo data</span>
+      <a class="button secondary" id="export" href="/api/export?mode=demo">↓ Export CSV</a>
+    </div>
+  </div>
+  <div id="alert" class="alert info" role="status">
+    <span class="alert-mark" id="alert-mark">i</span>
+    <div><strong id="alert-title">Loading dashboard…</strong><p id="alert-message">Please wait.</p></div>
+    <span class="time-label" id="last-reading">—</span>
+  </div>
+  <div id="demo-controls" class="demo-controls">
+    <div class="demo-label"><strong>Demo scenarios</strong><span>Try the alert conditions without hardware.</span></div>
+    <div class="scenario-buttons">
+      <button type="button" data-scenario="normal" class="scenario active">Normal</button>
+      <button type="button" data-scenario="low" class="scenario">Low gas</button>
+      <button type="button" data-scenario="critical" class="scenario">Critical gas</button>
+      <button type="button" data-scenario="gas" class="scenario">Gas warning</button>
+      <button type="button" data-scenario="fault" class="scenario">Sensor fault</button>
+    </div>
+  </div>
+  <section class="stats-grid" aria-label="Sensor readings">
+    <article class="metric"><div class="metric-heading"><span>Gross weight</span><span class="metric-symbol">kg</span></div><div class="metric-value" id="gross">—</div><p id="gross-detail">HX711 load cell</p></article>
+    <article class="metric"><div class="metric-heading"><span>Remaining gas</span><span class="metric-symbol green-symbol">LPG</span></div><div class="metric-value" id="remaining">—</div><p id="remaining-detail">Calculated from tare weight</p></article>
+    <article class="metric"><div class="metric-heading"><span>Gas consumed</span><span class="metric-symbol">↘</span></div><div class="metric-value" id="used">—</div><p>From full gas capacity</p></article>
+    <article class="metric"><div class="metric-heading"><span>MQ-2 response</span><span class="metric-symbol amber-symbol">ADC</span></div><div class="metric-value" id="mq">—</div><p id="mq-detail">Raw reading, not ppm</p></article>
+  </section>
+  <section class="main-grid">
+    <article class="panel cylinder-panel">
+      <div class="panel-top"><div><h2>Gas level</h2><p>Remaining cylinder capacity</p></div><span class="pill" id="weight-badge">—</span></div>
+      <div class="cylinder-content">
+        <div class="gauge-container" aria-label="Cylinder gas level">
+          <div class="valve"><div></div></div>
+          <div class="tank-body">
+            <div class="tank-fill" id="tank-fill"></div>
+            <div class="tank-lines"></div>
+            <div class="tank-number" id="tank-number">—</div>
+          </div>
+          <div class="tank-base"></div>
+        </div>
+        <div class="cylinder-details">
+          <div><span class="small-label">Gas remaining</span><strong id="cylinder-remaining">—</strong></div>
+          <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+          <div class="threshold-text"><span>Empty</span><span>Full</span></div>
+          <div class="detail-row"><span>Full capacity</span><b id="capacity">5.00 kg</b></div>
+          <div class="detail-row"><span>Empty weight</span><b id="empty">2.00 kg</b></div>
+          <div class="detail-row"><span>Refill threshold</span><b>20%</b></div>
+        </div>
+      </div>
+    </article>
+    <article class="panel prediction-panel">
+      <div class="panel-top"><div><h2>ML refill prediction</h2><p>Linear regression on consumption trends</p></div><span class="pill purple" id="model-badge">Training data</span></div>
+      <div class="forecast-main"><span>Estimated time until 20% remaining</span><div id="refill-days" class="forecast-value">—</div><p id="refill-date">Waiting for readings</p></div>
+      <div class="forecast-metrics">
+        <div><span>Daily consumption</span><strong id="rate">—</strong></div><div><span>Time until empty</span><strong id="empty-days">—</strong></div>
+        <div><span>Training samples</span><strong id="samples">—</strong></div><div><span>Model fit (R²)</span><strong id="fit">—</strong></div>
+      </div>
+      <p class="model-note" id="model-note">Forecast is an estimate, not a booking or safety measurement.</p>
+    </article>
+  </section>
+  <section class="analysis-grid">
+    <article class="panel chart-panel">
+      <div class="panel-top"><div><h2>Gas consumption trend</h2><p>Recent recorded gas weight · kg</p></div><span class="chart-legend"><i></i> Remaining gas</span></div>
+      <div class="chart-area"><canvas id="trend-chart" aria-label="Line chart of remaining gas weight" role="img"></canvas><div class="chart-empty" id="chart-empty" hidden>No valid weight readings to plot.</div></div>
+    </article>
+    <article class="panel integrations">
+      <div class="panel-top"><div><h2>Device & notifications</h2><p>Hardware and cloud status</p></div></div>
+      <div class="connection-row"><div><strong>Firebase</strong><small id="firebase-detail">Waiting for setup</small></div><span class="pill" id="firebase-pill">—</span></div>
+      <div class="connection-row"><div><strong>HX711 / load cell</strong><small id="hx-detail">Sensor status</small></div><span class="pill" id="hx-pill">—</span></div>
+      <div class="connection-row"><div><strong>MQ-2</strong><small>Experimental gas response</small></div><span class="pill" id="mq-pill">—</span></div>
+      <div class="connection-row"><div><strong>Telegram bot</strong><small>Manual test message</small></div><span class="pill" id="telegram-pill">—</span></div>
+      <button class="button primary block" type="button" id="telegram-button">Send Telegram test</button>
+      <p class="integration-hint" id="telegram-hint">The test is explicitly labeled as a simulation.</p>
+    </article>
+  </section>
+  <section class="data-grid">
+    <article class="panel history-panel">
+      <div class="panel-top"><div><h2>Recent sensor readings</h2><p id="storage-detail">Stored locally in SQLite</p></div><a class="text-link" id="export-table" href="/api/export?mode=demo">Export CSV ↗</a></div>
+      <div class="table-wrap"><table><thead><tr><th>Time</th><th>Weight (kg)</th><th>Gas (kg)</th><th>MQ-2</th><th>Status</th></tr></thead><tbody id="history-body"></tbody></table></div>
+    </article>
+    <article class="panel events-panel">
+      <div class="panel-top"><div><h2>Alert activity</h2><p>Warning and notification log</p></div></div>
+      <div id="events" class="event-list"></div>
+    </article>
+  </section>
+  <footer>Educational prototype only. MQ-2 raw ADC readings are not certified gas measurements. Demo data never enters live Firebase data.</footer>
+</main>
+<div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>
